@@ -1,0 +1,30 @@
+/* Rearrange the furniture for screens wider than 37.5em (i.e. 600px) */
+
+
+@media ( max-width : 600px) {
+	img{
+		display: none;
+	}
+	body>* {
+		margin: 0 auto;
+		max-width: 56.25em;
+	}
+	ul#features {
+		text-align: center;
+	}
+	ul#features li {
+		display: block;
+		margin: 2%;
+		min-height: 19em;
+		
+		width: 48%;
+	}
+}
+
+
+/* Rearrange the furniture for screens wider than 56.25em (i.e., 900px) */
+@media screen and (min-width: 900px) {
+	header {
+		height: 4em;
+	}
+}
